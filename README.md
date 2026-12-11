@@ -1,45 +1,31 @@
 
 <div align="center">
-
-# Rickson Kaue
-
-**Software Developer · Entrepreneur**
-
-Founder of **Ampere Web**
-
+  <img src="./banner.png" alt="Rickson Kaue — Software Developer" width="100%" />
 </div>
 
-## About
+## About me
 
-I'm a Brazilian software developer and founder of Ampere Web.
+I'm a software developer from Pernambuco, Brazil, and founder of **Ampere Web**.
 
-My work involves developing and maintaining web applications, mobile systems, business automation and server infrastructure.
+I work on software projects from development to deployment, including management systems, Android applications, backend services and server infrastructure.
 
-Most of my work is currently focused on private and commercial projects.
+Most of my work involves private and commercial projects.
 
-## Areas of development
+## Development
 
-- Backend development and REST APIs
-- Web applications and management systems
-- Android development
-- Business automation and system integrations
-- Server infrastructure and deployment
+- Backend & REST APIs
+- Web & mobile applications
+- Management systems
+- Automation & integrations
+- Infrastructure & deployment
 
-## Technologies
+## Tech Stack
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,androidstudio,php,laravel,mysql,docker,linux,git" />
+  <img src="https://skillicons.dev/icons?i=java,spring,androidstudio,php,laravel,mysql,docker,linux,nginx,git" />
 </div>
 
-## Professional experience
+## Connect
 
-**Ampere Web LTDA**  
-Founder & Software Developer
+[![Ampere Web](https://img.shields.io/badge/Ampere_Web-00B8D9?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ampere.web/)
 
-Software development, system integrations and technology services.
-
----
-
-<div align="center">
-  São José do Egito, Pernambuco — Brazil
-</div>
