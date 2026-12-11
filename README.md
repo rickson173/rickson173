@@ -1,35 +1,45 @@
 
+<div align="center">
+
 # Rickson Kaue
 
-**Software Developer | Founder of Ampere Web**
+**Software Developer · Entrepreneur**
 
-Building software solutions for real-world problems.
+Founder of **Ampere Web**
 
-## About me
+</div>
 
-- Software development
-- Web and mobile applications
-- REST APIs and system integrations
-- Business automation
-- Server infrastructure
+## About
 
-## Tech Stack
+I'm a Brazilian software developer and founder of Ampere Web.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+My work involves developing and maintaining web applications, mobile systems, business automation and server infrastructure.
 
-## Professional Work
+Most of my work is currently focused on private and commercial projects.
 
-Founder of **Ampere Web**, focused on software development, automation and digital solutions.
+## Areas of development
 
-Currently working on private and commercial software projects.
+- Backend development and REST APIs
+- Web applications and management systems
+- Android development
+- Business automation and system integrations
+- Server infrastructure and deployment
+
+## Technologies
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,androidstudio,php,laravel,mysql,docker,linux,git" />
+</div>
+
+## Professional experience
+
+**Ampere Web LTDA**  
+Founder & Software Developer
+
+Software development, system integrations and technology services.
 
 ---
 
-*Turning ideas into software.*
+<div align="center">
+  São José do Egito, Pernambuco — Brazil
+</div>
