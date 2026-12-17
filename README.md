@@ -42,14 +42,12 @@ Most of my work involves private and commercial projects. I also share personal 
 Interested in a project, collaboration, or a software solution? Feel free to reach out.
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact%20me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5587996068360)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-0078D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricksonkaue04@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-0078D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricksonkaue04@gmail.com) <!-- preserved-social:start --> [![Ampere Web](https://img.shields.io/badge/Ampere_Web-00B8D9?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ampere.web/) <!-- preserved-social:end -->
 
 - **WhatsApp (preferred):** [+55 (87) 99606-8360](https://wa.me/5587996068360) - Messages are preferred, as I rarely answer phone calls.
 - **Email:** [ricksonkaue04@gmail.com](mailto:ricksonkaue04@gmail.com)
 
-<!-- preserved-social:start -->
-[![Ampere Web](https://img.shields.io/badge/Ampere_Web-00B8D9?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ampere.web/)
-<!-- preserved-social:end -->
+
 
 ---
 
